@@ -20,10 +20,10 @@
 | --- | --- | --- |
 | 12/14（月） | 0.5h | I read some document about test a little bit|
 | 12/15（火） | 0.7h | I read this site(https://docs.cloud.google.com/architecture/framework?hl=ja)|
-| 12/16（水） | | |
-| 12/17（木） | | |
-| 12/18（金） | | |
-| 12/19（土） | | |
+| 12/16（水） | 0h | |
+| 12/17（木） | 0h | |
+| 12/18（金） | 0h | |
+| 12/19（土） | 1h | |
 | 12/20（日） | | |
 
 ### 問題演習
